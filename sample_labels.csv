@@ -1,0 +1,129 @@
+          , title    , characteristics_ch1.0.tissue type                         , characteristics_ch1.1.treatment     , characteristics_ch1.2.dissection
+GSM1551311, Normal-01, normal cervical epithelium                                , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551312, Normal-02, normal cervical epithelium                                , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551313, Normal-03, normal cervical epithelium                                , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551314, Normal-04, normal cervical epithelium                                , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551315, Normal-05, normal cervical epithelium                                , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551316, Normal-06, normal cervical epithelium                                , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551317, Normal-07, normal cervical epithelium                                , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551318, Normal-08, normal cervical epithelium                                , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551319, Normal-09, normal cervical epithelium                                , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551320, Normal-10, normal cervical epithelium                                , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551321, Normal-11, normal cervical epithelium                                , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551322, Normal-12, normal cervical epithelium                                , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551323, Normal-13, normal cervical epithelium                                , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551324, Normal-14, normal cervical epithelium                                , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551325, Normal-15, normal cervical epithelium                                , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551326, Normal-16, normal cervical epithelium                                , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551327, Normal-17, normal cervical epithelium                                , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551328, Normal-18, normal cervical epithelium                                , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551329, Normal-19, normal cervical epithelium                                , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551330, Normal-20, normal cervical epithelium                                , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551331, Normal-21, normal cervical epithelium                                , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551332, Normal-22, normal cervical epithelium                                , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551333, Normal-23, normal cervical epithelium                                , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551334, Normal-24, normal cervical epithelium                                , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551335, CIN1-01  , "cervical intraepithelial neoplasm, low grade lesion"     , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551336, CIN1-02  , "cervical intraepithelial neoplasm, low grade lesion"     , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551337, CIN1-03  , "cervical intraepithelial neoplasm, low grade lesion"     , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551338, CIN1-04  , "cervical intraepithelial neoplasm, low grade lesion"     , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551339, CIN1-05  , "cervical intraepithelial neoplasm, low grade lesion"     , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551340, CIN1-06  , "cervical intraepithelial neoplasm, low grade lesion"     , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551341, CIN1-07  , "cervical intraepithelial neoplasm, low grade lesion"     , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551342, CIN1-08  , "cervical intraepithelial neoplasm, low grade lesion"     , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551343, CIN1-09  , "cervical intraepithelial neoplasm, low grade lesion"     , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551344, CIN1-10  , "cervical intraepithelial neoplasm, low grade lesion"     , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551345, CIN1-11  , "cervical intraepithelial neoplasm, low grade lesion"     , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551346, CIN1-12  , "cervical intraepithelial neoplasm, low grade lesion"     , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551347, CIN1-13  , "cervical intraepithelial neoplasm, low grade lesion"     , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551348, CIN1-14  , "cervical intraepithelial neoplasm, low grade lesion"     , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551349, CIN2-01  , "cervical intraepithelial neoplasm, moderate grade lesion", "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551350, CIN2-02  , "cervical intraepithelial neoplasm, moderate grade lesion", "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551351, CIN2-03  , "cervical intraepithelial neoplasm, moderate grade lesion", "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551352, CIN2-04  , "cervical intraepithelial neoplasm, moderate grade lesion", "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551353, CIN2-05  , "cervical intraepithelial neoplasm, moderate grade lesion", "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551354, CIN2-06  , "cervical intraepithelial neoplasm, moderate grade lesion", "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551355, CIN2-07  , "cervical intraepithelial neoplasm, moderate grade lesion", "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551356, CIN2-08  , "cervical intraepithelial neoplasm, moderate grade lesion", "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551357, CIN2-09  , "cervical intraepithelial neoplasm, moderate grade lesion", "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551358, CIN2-10  , "cervical intraepithelial neoplasm, moderate grade lesion", "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551359, CIN2-11  , "cervical intraepithelial neoplasm, moderate grade lesion", "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551360, CIN2-12  , "cervical intraepithelial neoplasm, moderate grade lesion", "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551361, CIN2-13  , "cervical intraepithelial neoplasm, moderate grade lesion", "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551362, CIN2-14  , "cervical intraepithelial neoplasm, moderate grade lesion", "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551363, CIN2-15  , "cervical intraepithelial neoplasm, moderate grade lesion", "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551364, CIN2-16  , "cervical intraepithelial neoplasm, moderate grade lesion", "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551365, CIN2-17  , "cervical intraepithelial neoplasm, moderate grade lesion", "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551366, CIN2-18  , "cervical intraepithelial neoplasm, moderate grade lesion", "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551367, CIN2-19  , "cervical intraepithelial neoplasm, moderate grade lesion", "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551368, CIN2-20  , "cervical intraepithelial neoplasm, moderate grade lesion", "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551369, CIN2-21  , "cervical intraepithelial neoplasm, moderate grade lesion", "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551370, CIN2-22  , "cervical intraepithelial neoplasm, moderate grade lesion", "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551371, CIN3-01  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551372, CIN3-02  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551373, CIN3-03  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551374, CIN3-04  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551375, CIN3-05  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551376, CIN3-06  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551377, CIN3-07  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551378, CIN3-08  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551379, CIN3-09  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551380, CIN3-10  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551381, CIN3-11  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551382, CIN3-12  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551383, CIN3-13  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551384, CIN3-14  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551385, CIN3-15  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551386, CIN3-16  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551387, CIN3-17  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551388, CIN3-18  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551389, CIN3-19  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551390, CIN3-20  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551391, CIN3-21  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551392, CIN3-22  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551393, CIN3-23  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551394, CIN3-24  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551395, CIN3-25  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551396, CIN3-26  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551397, CIN3-27  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551398, CIN3-28  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551399, CIN3-29  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551400, CIN3-30  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551401, CIN3-31  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551402, CIN3-32  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551403, CIN3-33  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551404, CIN3-34  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551405, CIN3-35  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551406, CIN3-36  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551407, CIN3-37  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551408, CIN3-38  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551409, CIN3-39  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551410, CIN3-40  , "cervical intraepithelial neoplasm, high grade lesion"    , "flash-frozen biopsy, cryosectioned", laser-captured
+GSM1551411, Cancer-01, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", whole section
+GSM1551412, Cancer-02, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", laser captured
+GSM1551413, Cancer-03, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", laser captured
+GSM1551414, Cancer-04, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", whole section
+GSM1551415, Cancer-05, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", laser captured
+GSM1551416, Cancer-06, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", laser captured
+GSM1551417, Cancer-07, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", laser captured
+GSM1551418, Cancer-08, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", laser captured
+GSM1551419, Cancer-09, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", laser captured
+GSM1551420, Cancer-10, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", laser captured
+GSM1551421, Cancer-11, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", laser captured
+GSM1551422, Cancer-12, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", laser captured
+GSM1551423, Cancer-13, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", whole section
+GSM1551424, Cancer-14, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", whole section
+GSM1551425, Cancer-15, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", whole section
+GSM1551426, Cancer-16, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", laser captured
+GSM1551427, Cancer-17, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", laser captured
+GSM1551428, Cancer-18, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", whole section
+GSM1551429, Cancer-19, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", laser captured
+GSM1551430, Cancer-20, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", laser captured
+GSM1551431, Cancer-21, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", whole section
+GSM1551432, Cancer-22, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", laser captured
+GSM1551433, Cancer-23, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", laser captured
+GSM1551434, Cancer-24, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", laser captured
+GSM1551435, Cancer-25, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", laser captured
+GSM1551436, Cancer-26, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", laser captured
+GSM1551437, Cancer-27, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", laser captured
+GSM1551438, Cancer-28, cervical squamous epithelial cancer                       , "flash-frozen biopsy, cryosectioned", whole section
