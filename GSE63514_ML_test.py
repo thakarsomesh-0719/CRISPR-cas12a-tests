@@ -2,6 +2,14 @@ import pandas as pd
 import scipy.stats as stats
 import matplotlib.pyplot as plt
 import numpy as np
+from sklearn.decomposition import PCA
+from sklearn.preprocessing import StandardScaler
+from sklearn.feature_selection import SelectKBest, f_classif
+from sklearn.linear_model import LogisticRegression
+from sklearn.model_selection import RepeatedStratifiedKFold, cross_validate
+from sklearn.pipeline import make_pipeline
+
+
 gene_expression = pd.read_csv("GSE63514_labeled.csv", index_col=0)
 
 LABEL_COLUMN = "label"
@@ -12,14 +20,14 @@ CANCER = ["Cancer"]
 # To check general shape of the data
 # print(gene_expression[LABEL_COLUMN].value_counts()) #To check the different samples on the dataset and print them along with their counts
 labels = gene_expression[LABEL_COLUMN].astype(str)
-dataset_original = gene_expression.drop(columns=LABEL_COLUMN).select_dtypes("number").dropna(axis=1) #as the label_column holds the labels remove them to prevent cheating and drop na to drop not numeric columns
+dataset_unlabelled = gene_expression.drop(columns=LABEL_COLUMN).select_dtypes("number").dropna(axis=1) #as the label_column holds the labels remove them to prevent cheating and drop na to drop not numeric columns
 
 # The data is already log2 transformed, check source paper (log transformation is done to normalize the difference between the datapoints)
 
 filter_out_CIN = labels.isin(NORMAL + CANCER) # Only keep the normal and cancer samples for a basic machine learning model, CIN samples are held out for Step 8
-dataset_non_CIN = dataset_original[filter_out_CIN]
+dataset_non_CIN = dataset_unlabelled[filter_out_CIN]
 label_check = labels[filter_out_CIN].isin(CANCER).astype(int) # label to be checked is cancer is TRUE for cancer samples and is given the number 1 and vice versa for normal samples
-print("normal:", (label_check == 0).sum(), "cancer:", (label_check == 1).sum())
+print(f"normal: {(label_check == 0).sum()}\ncancer: {(label_check == 1).sum()} \n")
 assert label_check.nunique() == 2, "Fix NORMAL and CANCER to match the value_counts output"
 
 # Step 4: difference per gene, Welch t-test and FDR correction to find the differentially expressed genes between normal and cancer samples
@@ -35,10 +43,10 @@ up_expression = significance[significance.log2FC > 0].sort_values("log2FC", asce
 down_expression = significance[significance.log2FC < 0].sort_values("log2FC") #genes significantly lower in cancer than in normal.
 results.sort_values("FDR").to_csv("differential_genes.csv")
 
-print(f"up regulated genes (higher in cancer samples) {up_expression.head(10)}")
-print(f"down regulated genes (lower in cancer samples) {down_expression.head(10)}")
+print(f"up regulated genes (higher in cancer samples) \n {up_expression.head(5)}\n")
+print(f"down regulated genes (lower in cancer samples) \n {down_expression.head(5)}\n")
 
-print(results.head(10)) # To check
+print(f"results: \n{results.head(5)}") # To check
 
 #log2FC (log2 fold change) is cancer average minus normal average. Positive means higher in cancer, negative means lower
 # p: the t-test result for that gene alone.
@@ -53,4 +61,42 @@ for gene, row in pd.concat([up_expression.head(5), down_expression.head(5)]).ite
 plt.xlabel("log2 fold change (cancer vs normal)")
 plt.ylabel("-log10 FDR")
 plt.savefig("volcano.png", dpi=200)
-plt.show()
+# plt.show()
+
+top = list(up_expression.head(5).index) + list(down_expression.head(5).index) # Draw violin plots of the top 5 up and top 5 down genes
+if top:
+    fig, axes = plt.subplots(1, len(top), figsize=(3 * len(top), 4), squeeze=False)
+    for ax, gene in zip(axes[0], top):
+        ax.violinplot([normal[gene], cancer[gene]], showmedians=True)
+        ax.set_xticks([1, 2], ["Normal", "Cancer"])
+        ax.set_title(gene)
+    plt.savefig("violin.png", dpi=200)
+    # plt.show()
+
+pcs_result = PCA(n_components=2).fit_transform(StandardScaler().fit_transform(dataset_unlabelled))
+print(f"pcs results \n{pcs_result[0:5]}") 
+plt.figure(figsize=(7, 6))
+for name in labels.unique():
+    m = (labels == name).to_numpy()
+    plt.scatter(pcs_result[m, 0], pcs_result[m, 1], label=name)
+plt.xlabel("PC1")
+plt.ylabel("PC2")
+plt.legend()
+plt.savefig("pca.png", dpi=200)
+# plt.show()
+
+training_values = dataset_unlabelled[filter_out_CIN]
+print(f"Training values shape: {training_values.shape}, Label check shape: {label_check.shape}")
+
+# Step 7: classifier, gene selection sits inside the pipeline so the test folds never influence it
+model = make_pipeline(SelectKBest(f_classif, k=50), StandardScaler(), LogisticRegression(C=0.1, max_iter=5000))
+cv = RepeatedStratifiedKFold(n_splits=5, n_repeats=10, random_state=42)
+scores = cross_validate(model, training_values, label_check, cv=cv, scoring=["balanced_accuracy", "roc_auc"])
+print("balanced accuracy:", scores["test_balanced_accuracy"].mean().round(3))
+print("ROC AUC:", scores["test_roc_auc"].mean().round(3))
+
+# Step 8: score the held-out samples (CIN1 to CIN3) with the normal vs cancer model
+model.fit(training_values, label_check)
+if (~filter_out_CIN).any():
+    held = pd.DataFrame({"stage": labels[~filter_out_CIN], "cancer_score": model.predict_proba(dataset_unlabelled[~filter_out_CIN])[:, 1]})
+    print(held.groupby("stage").cancer_score.describe())
