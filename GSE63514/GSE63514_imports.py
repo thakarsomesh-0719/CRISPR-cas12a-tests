@@ -1,6 +1,5 @@
 # to import GSE63514 gene expression data
 import GEOparse
-import pandas as pd
 
 gse = GEOparse.get_GEO("GSE63514", destdir="geo_cache")
 expr = gse.pivot_samples("VALUE")  # rows = probe sets, columns = GSM IDs, values = log2 GC-RMA
