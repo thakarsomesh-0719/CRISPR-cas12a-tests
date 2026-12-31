@@ -9,8 +9,9 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import RepeatedStratifiedKFold, cross_validate
 from sklearn.pipeline import make_pipeline
 
+FILE_PATH = "C:\\Users\\thaka\\OneDrive\\Desktop\\CRISPR-cas12a test\\GSE63514\\GSE63514_labeled.csv"
 
-gene_expression = pd.read_csv("GSE63514_labeled.csv", index_col=0)
+gene_expression = pd.read_csv(FILE_PATH, index_col=0)
 
 LABEL_COLUMN = "label"
 NORMAL = ["Normal"]
@@ -88,14 +89,12 @@ plt.savefig("pca.png", dpi=200)
 training_values = dataset_unlabelled[filter_out_CIN]
 print(f"Training values shape: {training_values.shape}, Label check shape: {label_check.shape}")
 
-# Step 7: classifier, gene selection sits inside the pipeline so the test folds never influence it
 model = make_pipeline(SelectKBest(f_classif, k=50), StandardScaler(), LogisticRegression(C=0.1, max_iter=5000))
 cv = RepeatedStratifiedKFold(n_splits=5, n_repeats=10, random_state=42)
 scores = cross_validate(model, training_values, label_check, cv=cv, scoring=["balanced_accuracy", "roc_auc"])
 print("balanced accuracy:", scores["test_balanced_accuracy"].mean().round(3))
 print("ROC AUC:", scores["test_roc_auc"].mean().round(3))
 
-# Step 8: score the held-out samples (CIN1 to CIN3) with the normal vs cancer model
 model.fit(training_values, label_check)
 if (~filter_out_CIN).any():
     held = pd.DataFrame({"stage": labels[~filter_out_CIN], "cancer_score": model.predict_proba(dataset_unlabelled[~filter_out_CIN])[:, 1]})

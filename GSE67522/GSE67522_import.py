@@ -1,26 +1,32 @@
 import GEOparse
-import numpy as np
-from GEOparse.GEOTypes import GSE
 
-gse = GEOparse.get_GEO(geo="GSE67522", destdir="geo_cache")
-assert isinstance(gse, GSE)  # tells VS Code this is a series, which clears the attribute warnings
+gse = GEOparse.get_GEO(geo="GSE67522")
 
-expr = gse.pivot_samples("VALUE")  # rows = probes, columns = GSM IDs
-print("value range:", expr.min().min(), expr.max().max())
-if expr.max().max() > 50:
-    expr = np.log2(expr.clip(lower=0) + 1)
+# 1. Create the expression matrix (probes as rows, samples as columns)
+expression_df = gse.pivot_samples('VALUE')
+print(expression_df.head())
 
-symbols = gse.gpls["GPL10558"].table.set_index("ID")["Symbol"]  # this platform calls the column "Symbol"
-probes = expr.join(symbols).dropna(subset=["Symbol"])
+# 2. Extract sample metadata (clinical info, treatments, phenotypes)
+phenotype_df = gse.phenotype_data
+print(phenotype_df[['title', 'source_name_ch1']].head())
 
-# keep the probe with the highest mean for each gene
-best = probes.drop(columns="Symbol").mean(axis=1).sort_values(ascending=False).index
-gene_expression_dataset = probes.loc[best].drop_duplicates("Symbol").set_index("Symbol").T  # samples x genes
-print(gene_expression_dataset.shape)
-gene_expression_dataset.to_csv("GSE67522_gene_expression.csv")
+# 3. Inspect series-level metadata
+print("Title:", gse.metadata['title'][0])
+print("Summary:", gse.metadata['summary'][0])
 
-pheno = gse.phenotype_data
-label_cols = ["title"] + [c for c in pheno.columns if c.startswith("characteristics")]
-print(pheno[label_cols].to_string())
-pheno[label_cols].to_csv("GSE67522_labels.csv")
-print("GSE67522 phenotype data saved to GSE67522_labels.csv")
+# Check which platform ID(s) are in the series
+print(gse.gpls.keys())  # e.g., dict_keys(['GPL8300'])
+
+# Get the annotation table for that platform
+gpl_id = list(gse.gpls.keys())[0]
+annot_df = gse.gpls[gpl_id].table
+
+# View available annotation columns (commonly 'ID' and 'Gene Symbol')
+print(annot_df.columns)
+
+# Merge gene symbols with your expression data
+merged_df = expression_df.merge(
+    annot_df[['ID', 'Gene Symbol']], 
+    left_index=True, 
+    right_on='ID'
+)
